@@ -1,6 +1,5 @@
-# ProjektIdee 
+# ProjektIdee Hide N' Seek
 
 
-Trash-IT ist eine App die die Müllentsorgung in einer WG regeln soll. Es wird öfter vergessen die passenden Tonnen raus zu stellen. Deshalb gibt es das Problem das die Tonnen manchmal überfüllt sind, weil sie vergessen wurden. Aus dem Grund soll die App auf den Standort der einzelnen Mitbewohner zugreifen und eine Benachrichtigung abschicken wenn jemand Zuhause ist und noch eine Tonne zur Abholung raus zu bringen ist.
+Hide N' Seek (übersetzt: Verstecken und Suchen) ist eine App, die das klassiche Versteckenspiel auf einem größeren Spielraum ermöglichen soll. Die Spielteilnehmer können mithilfe der App eine Spielrunde erstellen und direkt loslegen. Die mobile Applikation soll auf den Standort der sich Versteckenden zugreifen. Die Positionen werden auf einer Karte für den Suchenden dargestellt und soll als Hilfestellung für ihn dienen. Die Verstecker haben natürlcih keine Einsicht auf die Position des Suchenden und erhalten gelegentlich allgemeine Informationen zur Spielrunde wie z.B. verbleibende Spielzeit und verbleibende Spieler in Form von Benachrichtigungen. 
 
-![](https://github.com/NamSonVu/MoCo2023/blob/main/Wireframe%20Moco.png)
