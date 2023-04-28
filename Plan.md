@@ -1,0 +1,4 @@
+- Wireframe / UI Umsetzung
+- Hider und Seeker Gruppenerstellung umsetzen mit Firebase
+- Funktion der Standortbestimmung einbauen
+  - Google Maps Einbiundung?
